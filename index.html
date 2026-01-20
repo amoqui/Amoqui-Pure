@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="csrf-token" content="wZhuqSlPqgvfMyfG6r3GUCYyb1IUAVFfEXvBuhto">
+    <title>AmoqUI - Modern UI Components</title>
+    <style>
+        :root {
+            --skinColor: #000000;
+            --skinHoverColor: #000000;
+            --skinColor2: #cccccc;
+            --skinColor3: #dddddd;
+            --lightColor: #F2F4F6;
+            --lightColor2: #F7F8FA;
+            --lightColor3: #F7F9FB;
+            --whiteColor: #FFF;
+            --blackColor: #000;
+            --darkColor: #0D0E10;
+            --darkColor2: #101A1F;
+            --darkHoverColor: #272E2E;
+            --grayColor: #818195;
+            --grayColor2: #74807F;
+            --grayColor3: #9E9EA9;
+            --borderColor: #D9D9DF;
+            --linkColor: #6a7282;
+            --linkColorHover: #1e2939;
+
+        }
+    </style>
+    <link rel="stylesheet" href="public/assets/global/bootstrap-5.3.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="public/assets/global/nice-select/nice-select.css">
+    <link rel="stylesheet" href="public/assets/global/select2/select2.min.css">
+    <link rel="stylesheet"
+        href="public/assets/frontend/theme/icons/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/vendors/image-zoom/image-zoom.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/vendors/jquery-ui/jquery-ui.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/vendors/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/vendors/magnific-popup/magnific-popup.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/vendors/rprogressbar/jquery.rprogessbar.min.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/vendors/dript/drift-basic.min.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/vendors/venobox/venobox.min.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/vendors/wow-js/animate.min.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/css/style.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/css/responsive.css">
+    <link rel="stylesheet" href="public/assets/frontend/theme/css/custom.css">
+    <link href="public/assets/global/summernote/summernote-lite.min.css" rel="stylesheet">
+    <link href="public/assets/global/tagify-master/dist/tagify.css" rel="stylesheet" type="text/css">
+    <script src="public/assets/global/jquery-3.7.1/jquery-3.7.1.min.js"></script>
+
+</head>
+<body>
+    <section class="top-header-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div
+                        class="d-flex align-items-center justify-content-center justify-content-md-between flex-column flex-md-row flex-wrap column-gap-4 row-gap-2 contact-wrapper">
+                        <div
+                            class="d-flex align-items-center flex-wrap column-gap-2 row-gap-2 justify-content-center justify-content-md-start flex-column flex-sm-row">
+                            <a href="tel:+1 (307) 236-8575"
+                                class="d-flex column-gap-2px align-items-start header-phone">
+                                <img src="public/assets/frontend/theme/images/image-icons/call-calling-white-18.svg"
+                                    alt="">
+                                <span class="text-white mt-3px al-title-14px text-break">Hotline : +1 (307)
+                                    236-8575</span>
+                            </a>
+                            <a href="mailto:admin@example.com"
+                                class="d-flex column-gap-2px align-items-start contact-info-line">
+                                <img src="public/assets/frontend/theme/images/image-icons/sms-white-18.svg" alt="">
+                                <span class="text-white mt-3px al-title-14px text-break">Email :
+                                    wycanijeza@mailinator.com</span>
+                            </a>
+                        </div>
+                        <div
+                            class="d-flex align-items-center flex-wrap column-gap-2 row-gap-2 justify-content-center justify-content-md-end flex-column flex-sm-row">
+
+                            <form action="#" onchange="$(this).submit();">
+                                <select name="active_lan_id"
+                                    class="white-borderless-select right fsh-nice-select z-index-1041">
+                                    <option value="1" __blade_open__icrsyw5ndwfnzs0>English</option>
+                                    <option value="2" __blade_open__icrsyw5ndwfnzs0>Bangla</option>
+                                </select>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <link rel="stylesheet" href="public/assets/frontend/theme/css/header.css" style="">
+    <link rel="stylesheet" href="public/assets/frontend/theme/css/footer.css" style="">
+    <link rel="stylesheet" href="public/assets/frontend/theme/css/responsive.css" style="">
+
+    <header class="logo-header">
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-auto col-lg order-2 order-lg-1">
+                    <a href="#" class="header-logo">
+                        <img src="public/assets/frontend/theme/images/images/logo.png" alt="logo">
+                    </a>
+                </div>
+                <div class="col-auto col-lg-6 order-1 order-lg-2">
+                    <div class="d-lg-flex justify-content-center d-none">
+                        <nav>
+                            <ul class="header-menu-ul">
+                                <li class="header-menuitem-have-sub">
+                                    <a href="#" class="header-menuitem-a header-menuitem-a-have-sub  active ">
+                                        <span>Home</span>
+                                    </a>
+                                </li>
+                                <li class="mega-menu-btn-wrap">
+                                    <a href="javascript:void(0)" class="header-menuitem-a mega-menu-btn">
+                                        <span>Categories</span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewbox="0 0 16 16" fill="none">
+                                            <path
+                                                d="M12.4734 6.47332C12.4114 6.41084 12.3376 6.36124 12.2564 6.32739C12.1752 6.29355 12.088 6.27612 12 6.27612C11.912 6.27612 11.8249 6.29355 11.7436 6.32739C11.6624 6.36124 11.5887 6.41084 11.5267 6.47332L8.47335 9.52666C8.41138 9.58914 8.33764 9.63874 8.2564 9.67258C8.17516 9.70643 8.08803 9.72385 8.00002 9.72385C7.91201 9.72385 7.82487 9.70643 7.74363 9.67258C7.66239 9.63874 7.58866 9.58914 7.52669 9.52666L4.47335 6.47332C4.41138 6.41084 4.33764 6.36124 4.2564 6.32739C4.17516 6.29355 4.08803 6.27612 4.00002 6.27612C3.91201 6.27612 3.82487 6.29355 3.74364 6.32739C3.6624 6.36124 3.58866 6.41084 3.52669 6.47332C3.40252 6.59823 3.33282 6.7672 3.33282 6.94332C3.33282 7.11945 3.40252 7.28841 3.52669 7.41332L6.58669 10.4733C6.96169 10.8479 7.47002 11.0582 8.00002 11.0582C8.53002 11.0582 9.03835 10.8479 9.41335 10.4733L12.4734 7.41332C12.5975 7.28841 12.6672 7.11945 12.6672 6.94332C12.6672 6.7672 12.5975 6.59823 12.4734 6.47332Z"
+                                                fill="#0D0E10"></path>
+                                        </svg>
+                                    </a>
+                                    <!-- Mega Menu -->
+                                    <div class=" mega-menu-wrap">
+                                        <div class="container">
+                                            <div class="row">
+                                                <div class="col-12">
+                                                    <div class="mega-menu-inner-wrap">
+                                                        <div class="mega-list-ads-wrap d-flex gap-3 align-items-start">
+                                                            <div class="mega-list-main-wrap">
+                                                                <div class="mega-list-wrap">
+                                                                    <a href="#">
+                                                                        <h5 class="al-title-16px px-10px mb-12px">
+                                                                            Kids’ Fashion</h5>
+                                                                    </a>
+                                                                    <ul class="mega-nav">
+                                                                        <li class="mega-nav-item"><a href="#"
+                                                                                class="mega-nav-link">Boys Wear</a>
+                                                                        </li>
+                                                                        <li class="mega-nav-item"><a href="#"
+                                                                                class="mega-nav-link">Girls Wear</a>
+                                                                        </li>
+                                                                    </ul>
+                                                                </div>
+                                                                <div class="mega-list-wrap">
+                                                                    <a href="#">
+                                                                        <h5 class="al-title-16px px-10px mb-12px">
+                                                                            Men’s Fashion</h5>
+                                                                    </a>
+                                                                    <ul class="mega-nav">
+                                                                        <li class="mega-nav-item"><a href="#"
+                                                                                class="mega-nav-link">Casual Wear</a>
+                                                                        </li>
+                                                                        <li class="mega-nav-item"><a href="#"
+                                                                                class="mega-nav-link">Formal Wear</a>
+                                                                        </li>
+                                                                        <li class="mega-nav-item"><a href="#"
+                                                                                class="mega-nav-link">Sportswear</a>
+                                                                        </li>
+                                                                    </ul>
+                                                                </div>
+                                                                <div class="mega-list-wrap">
+                                                                    <a href="#">
+                                                                        <h5 class="al-title-16px px-10px mb-12px">
+                                                                            Seasonal &amp; Special</h5>
+                                                                    </a>
+                                                                    <ul class="mega-nav">
+                                                                        <li class="mega-nav-item"><a href="#"
+                                                                                class="mega-nav-link">Summer Wear</a>
+                                                                        </li>
+                                                                        <li class="mega-nav-item"><a href="#"
+                                                                                class="mega-nav-link">Winter Wear</a>
+                                                                        </li>
+                                                                    </ul>
+                                                                </div>
+                                                                <div class="mega-list-wrap">
+                                                                    <a href="#">
+                                                                        <h5 class="al-title-16px px-10px mb-12px">
+                                                                            Women’s Fashion</h5>
+                                                                    </a>
+                                                                    <ul class="mega-nav">
+                                                                        <li class="mega-nav-item"><a href="#"
+                                                                                class="mega-nav-link">Dresses &amp;
+                                                                                Gowns</a>
+                                                                        </li>
+                                                                        <li class="mega-nav-item"><a href="#"
+                                                                                class="mega-nav-link">Tops</a>
+                                                                        </li>
+                                                                    </ul>
+                                                                </div>
+                                                            </div>
+                                                            <div class="mega-ads-wrap">
+                                                                <img class="banner"
+                                                                    src="public/assets/frontend/theme/images/images/kids-fashion.webp"
+                                                                    alt="Kids’ Fashion">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li><a href="#" class="header-menuitem-a ">Store</a>
+                                </li>
+                                <li><a href="#" class="header-menuitem-a ">Events</a>
+                                </li>
+                                <li><a href="#" class="header-menuitem-a ">Blog</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="d-block d-lg-none">
+                        <button class="menu-button" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24"
+                                fill="none">
+                                <path
+                                    d="M21 5.25H3C2.59 5.25 2.25 4.91 2.25 4.5C2.25 4.09 2.59 3.75 3 3.75H21C21.41 3.75 21.75 4.09 21.75 4.5C21.75 4.91 21.41 5.25 21 5.25Z"
+                                    fill="#0F1311"></path>
+                                <path
+                                    d="M21 10.25H3C2.59 10.25 2.25 9.91 2.25 9.5C2.25 9.09 2.59 8.75 3 8.75H21C21.41 8.75 21.75 9.09 21.75 9.5C21.75 9.91 21.41 10.25 21 10.25Z"
+                                    fill="#0F1311"></path>
+                                <path
+                                    d="M21 15.25H3C2.59 15.25 2.25 14.91 2.25 14.5C2.25 14.09 2.59 13.75 3 13.75H21C21.41 13.75 21.75 14.09 21.75 14.5C21.75 14.91 21.41 15.25 21 15.25Z"
+                                    fill="#0F1311"></path>
+                                <path
+                                    d="M21 20.25H3C2.59 20.25 2.25 19.91 2.25 19.5C2.25 19.09 2.59 18.75 3 18.75H21C21.41 18.75 21.75 19.09 21.75 19.5C21.75 19.91 21.41 20.25 21 20.25Z"
+                                    fill="#0F1311"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-auto col-lg order-3">
+                    <div class="d-flex align-items-center gap-4 justify-content-end">
+                        <button type="button"
+                            class="search-modal-btn d-none d-lg-block svg-link header-svg-link d-flex align-items-center"
+                            data-bs-toggle="modal" data-bs-target="#searchModal">
+                            <span class="header-svg-link-inner" data-bs-toggle="tooltip" data-bs-title="Search"
+                                data-bs-placement="bottom">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewbox="0 0 18 18"
+                                    fill="none">
+                                    <path
+                                        d="M8.625 16.3125C4.3875 16.3125 0.9375 12.8625 0.9375 8.625C0.9375 4.3875 4.3875 0.9375 8.625 0.9375C12.8625 0.9375 16.3125 4.3875 16.3125 8.625C16.3125 12.8625 12.8625 16.3125 8.625 16.3125ZM8.625 2.0625C5.0025 2.0625 2.0625 5.01 2.0625 8.625C2.0625 12.24 5.0025 15.1875 8.625 15.1875C12.2475 15.1875 15.1875 12.24 15.1875 8.625C15.1875 5.01 12.2475 2.0625 8.625 2.0625Z"
+                                        fill="#0D0E10"></path>
+                                    <path
+                                        d="M16.5 17.0625C16.3575 17.0625 16.215 17.01 16.1025 16.8975L13.5001 14.2951C13.2826 14.0776 13.2826 13.7176 13.5001 13.5001C13.7176 13.2826 14.0776 13.2826 14.2951 13.5001L16.8975 16.1025C17.115 16.32 17.115 16.68 16.8975 16.8975C16.785 17.01 16.6425 17.0625 16.5 17.0625Z"
+                                        fill="#0D0E10"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="d-flex align-items-center gap-3 justify-content-end">
+                            <!-- without login -->
+                            <div class="">
+                                <a href="javascript:;" onclick=""
+                                    class="svg-link header-svg-link d-flex align-items-center" data-bs-toggle="modal">
+                                    <span class="svg-block header-svg-link-inner" data-bs-toggle="tooltip"
+                                        data-bs-title="Login" data-bs-placement="bottom">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                            viewbox="0 0 18 18" fill="none">
+                                            <path
+                                                d="M9 9.5625C6.6225 9.5625 4.6875 7.6275 4.6875 5.25C4.6875 2.8725 6.6225 0.9375 9 0.9375C11.3775 0.9375 13.3125 2.8725 13.3125 5.25C13.3125 7.6275 11.3775 9.5625 9 9.5625ZM9 2.0625C7.245 2.0625 5.8125 3.495 5.8125 5.25C5.8125 7.005 7.245 8.4375 9 8.4375C10.755 8.4375 12.1875 7.005 12.1875 5.25C12.1875 3.495 10.755 2.0625 9 2.0625Z"
+                                                fill="#0D0E10"></path>
+                                            <path
+                                                d="M15.4426 17.0625C15.1351 17.0625 14.8801 16.8075 14.8801 16.5C14.8801 13.9125 12.2401 11.8125 9.00011 11.8125C5.76011 11.8125 3.12012 13.9125 3.12012 16.5C3.12012 16.8075 2.86512 17.0625 2.55762 17.0625C2.25012 17.0625 1.99512 16.8075 1.99512 16.5C1.99512 13.2975 5.13761 10.6875 9.00011 10.6875C12.8626 10.6875 16.0051 13.2975 16.0051 16.5C16.0051 16.8075 15.7501 17.0625 15.4426 17.0625Z"
+                                                fill="#0D0E10"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                            <div class="d-none d-lg-block">
+                                <a href="javascript:void(0)" class="svg-link header-svg-link d-flex align-items-center">
+                                    <span class="header-svg-link-inner" data-bs-toggle="tooltip"
+                                        data-bs-title="Wishlist" data-bs-placement="bottom">
+                                        <span class="svg-block position-relative">
+                                            <span class="dark-circle-badge">0</span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                                viewbox="0 0 18 18" fill="none">
+                                                <path
+                                                    d="M9 16.2375C8.7675 16.2375 8.5425 16.2075 8.355 16.14C5.49 15.1575 0.9375 11.67 0.9375 6.51745C0.9375 3.89245 3.06 1.76245 5.67 1.76245C6.9375 1.76245 8.1225 2.25745 9 3.14245C9.8775 2.25745 11.0625 1.76245 12.33 1.76245C14.94 1.76245 17.0625 3.89995 17.0625 6.51745C17.0625 11.6775 12.51 15.1575 9.645 16.14C9.4575 16.2075 9.2325 16.2375 9 16.2375ZM5.67 2.88745C3.6825 2.88745 2.0625 4.51495 2.0625 6.51745C2.0625 11.64 6.99 14.49 8.7225 15.0825C8.8575 15.1275 9.15 15.1275 9.285 15.0825C11.01 14.49 15.945 11.6475 15.945 6.51745C15.945 4.51495 14.325 2.88745 12.3375 2.88745C11.1975 2.88745 10.14 3.41995 9.4575 4.34245C9.2475 4.62745 8.7675 4.62745 8.5575 4.34245C7.86 3.41245 6.81 2.88745 5.67 2.88745Z"
+                                                    fill="#0D0E10"></path>
+                                            </svg>
+                                        </span>
+                                    </span>
+                                </a>
+                            </div>
+                            <a onclick="" data-bs-toggle="offcanvas" href="#offcanvasCart" role="button"
+                                aria-controls="offcanvasCart"
+                                class="svg-link header-svg-link d-flex align-items-center">
+                                <span class="header-svg-link-inner" data-bs-toggle="tooltip" data-bs-title="Cart"
+                                    data-bs-placement="bottom">
+                                    <span class="svg-block position-relative">
+                                        <span class="dark-circle-badge" id="header-cart-item-counter">0</span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                            viewbox="0 0 18 18" fill="none">
+                                            <path
+                                                d="M12.3673 17.0625H5.62483C4.33483 17.0625 3.36733 16.7175 2.76733 16.035C2.16733 15.3525 1.93482 14.3625 2.09232 13.08L2.76733 7.455C2.96233 5.7975 3.38233 4.3125 6.30733 4.3125H11.7073C14.6248 4.3125 15.0448 5.7975 15.2473 7.455L15.9223 13.08C16.0723 14.3625 15.8473 15.36 15.2473 16.035C14.6248 16.7175 13.6648 17.0625 12.3673 17.0625ZM6.29982 5.4375C4.13982 5.4375 4.03483 6.29249 3.87733 7.58249L3.20233 13.2075C3.08983 14.16 3.22483 14.8575 3.60733 15.285C3.98983 15.7125 4.66483 15.93 5.62483 15.93H12.3673C13.3273 15.93 14.0023 15.7125 14.3848 15.285C14.7673 14.8575 14.9023 14.16 14.7898 13.2075L14.1148 7.58249C13.9573 6.28499 13.8598 5.4375 11.6923 5.4375H6.29982Z"
+                                                fill="#0D0E10"></path>
+                                            <path
+                                                d="M12 6.5625C11.6925 6.5625 11.4375 6.3075 11.4375 6V3.375C11.4375 2.565 10.935 2.0625 10.125 2.0625H7.875C7.065 2.0625 6.5625 2.565 6.5625 3.375V6C6.5625 6.3075 6.3075 6.5625 6 6.5625C5.6925 6.5625 5.4375 6.3075 5.4375 6V3.375C5.4375 1.9425 6.4425 0.9375 7.875 0.9375H10.125C11.5575 0.9375 12.5625 1.9425 12.5625 3.375V6C12.5625 6.3075 12.3075 6.5625 12 6.5625Z"
+                                                fill="#0D0E10"></path>
+                                        </svg>
+                                    </span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <footer class="footer-section-main">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <div
+                                class="footer-top-area mb-30px pb-30px d-flex align-items-end justify-content-between gap-4 flex-wrap">
+                                <div class="">
+                                    <a href="#" class="footer-logo mb-3">
+                                        <img src="public/assets/frontend/theme/images/images/logo.png" alt="logo">
+                                    </a>
+                                    <p class="al-subtitle2-16px max-w-337px builder-editable" builder-identity="1">Lorem
+                                        ipsum dolor sit amet, consectetur they adipiscing elit ut aliquam, purus sit
+                                        amet luctus venenatis.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-8">
+                            <div class="footer-middle-area d-flex justify-content-between flex-wrap">
+                                <div class="footer-nav-area">
+                                    <h4 class="al-title-18px mb-4 builder-editable" builder-identity="2">
+                                        Quick Links</h4>
+                                    <ul class="d-flex flex-column gap-18px">
+                                        <li><a href="#" class="footer-nav-link">Home</a></li>
+                                        <li><a href="#" class="footer-nav-link">Blog</a></li>
+                                        <li><a href="#" class="footer-nav-link">Store</a></li>
+                                        <li><a href="#" class="footer-nav-link">Events</a></li>
+                                        <li><a href="#" class="footer-nav-link">Contact Us</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-nav-area">
+                                    <h4 class="al-title-18px text-white mb-4 builder-editable" builder-identity="3">Top
+                                        Categories</h4>
+                                    <ul class="d-flex flex-column gap-18px">
+                                        <li><a href="#" class="footer-nav-link">Kids’ Fashion</a></li>
+                                        <li><a href="#" class="footer-nav-link">Men’s Fashion</a></li>
+                                        <li><a href="#" class="footer-nav-link">Seasonal &amp; Special</a></li>
+                                        <li><a href="#" class="footer-nav-link">Women’s Fashion</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-nav-area">
+                                    <h4 class="al-title-18px text-white mb-4 builder-editable" builder-identity="4">
+                                        Support</h4>
+                                    <ul class="d-flex flex-column gap-18px">
+                                        <li><a href="#" class="footer-nav-link">About us</a></li>
+                                        <li><a href="#" class="footer-nav-link">Privacy policy</a></li>
+                                        <li><a href="#" class="footer-nav-link">Refund policy</a></li>
+                                        <li><a href="#" class="footer-nav-link">Terms and condition</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-nav-area">
+                                    <h4 class="al-title-18px text-white mb-4 builder-editable" builder-identity="5">
+                                        Contact Us</h4>
+                                    <ul class="d-flex flex-column gap-18px">
+                                        <li>
+                                            <a href="tel:+1 (307) 236-8575" class="footer-nav-link">
+                                                <div class="d-flex column-gap-2 align-items-center">
+                                                    <img src="public/assets/frontend/theme/images/image-icons/call-red-24.svg"
+                                                        alt="icon">
+                                                    <p class="footer-nav-link">+1 (307) 236-8575</p>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="mailto:wycanijeza@mailinator.com" class="footer-nav-link">
+                                                <div class="d-flex column-gap-2 align-items-center">
+                                                    <img src="public/assets/frontend/theme/images/image-icons/sms-red-24.svg"
+                                                        alt="icon">
+                                                    <p class="footer-nav-link">wycanijeza@mailinator.com</p>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div
+                        class="footer-copyright-area d-flex align-items-center justify-content-center justify-content-sm-between column-gap-4 row-gap-4 flex-wrap flex-column flex-sm-row">
+                        <p class="al-subtitle2-16px lh-1  text-center text-sm-left builder-editable"
+                            builder-identity="6"> Copyright © 2025 | All rights reserved</p>
+                        <ul
+                            class="d-flex align-items-center gap-20px flex-wrap justify-content-center justify-content-sm-start">
+                            <li>
+                                <a href="https://www.facebook.com" target="_blank" class="svg-link d-block">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="18" viewbox="0 0 19 18"
+                                        fill="none">
+                                        <g clip-path="url(#clip0_1208_14439)">
+                                            <path
+                                                d="M18.8134 8.99994C18.8134 4.02941 14.6019 0 9.4067 0C4.21152 0 0 4.02941 0 8.99994C0 13.492 3.43988 17.2154 7.9369 17.8905V11.6015H5.54848V8.99994H7.9369V7.01714C7.9369 4.76153 9.34129 3.5156 11.49 3.5156C12.5188 3.5156 13.5956 3.69138 13.5956 3.69138V5.90621H12.4095C11.241 5.90621 10.8765 6.60001 10.8765 7.31245V8.99994H13.4854L13.0683 11.6015H10.8765V17.8905C15.3735 17.2154 18.8134 13.492 18.8134 8.99994Z"
+                                                fill="#9E9EA9"></path>
+                                        </g>
+                                        <defs>
+                                            <clippath id="clip0_1208_14439">
+                                                <rect width="18.8134" height="17.9999" fill="#9E9EA9"></rect>
+                                            </clippath>
+                                        </defs>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.x.com" target="_blank" class="svg-link d-block">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewbox="0 0 20 18"
+                                        fill="none">
+                                        <g clip-path="url(#clip0_1208_14442)">
+                                            <path
+                                                d="M11.9519 7.63284L18.8509 0.0527344H17.2161L11.2257 6.63443L6.4412 0.0527344H0.922852L8.15795 10.0054L0.922852 17.9543H2.55778L8.88377 11.0038L13.9365 17.9543H19.4549L11.9515 7.63284H11.9519ZM9.71268 10.0931L8.97961 9.10205L3.14687 1.21605H5.65802L10.3651 7.5803L11.0982 8.57136L17.2168 16.8439H14.7057L9.71268 10.0935V10.0931Z"
+                                                fill="#9E9EA9"></path>
+                                        </g>
+                                        <defs>
+                                            <clippath id="clip0_1208_14442">
+                                                <rect width="18.9393" height="17.9016" fill="#9E9EA9"
+                                                    transform="translate(0.719727 0.0527344)"></rect>
+                                            </clippath>
+                                        </defs>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com" target="_blank" class="svg-link d-block">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="18" viewbox="0 0 19 18"
+                                        fill="none">
+                                        <g clip-path="url(#clip0_1208_14435)">
+                                            <path
+                                                d="M9.5629 1.62069C11.967 1.62069 12.2517 1.63124 13.1971 1.67343C14.0758 1.7121 14.5503 1.85975 14.8666 1.9828C15.2849 2.14452 15.5871 2.34139 15.9 2.65428C16.2163 2.97068 16.4096 3.26951 16.5713 3.68787C16.6943 4.00427 16.8419 4.48239 16.8806 5.35778C16.9227 6.30699 16.9333 6.59175 16.9333 8.99291C16.9333 11.3976 16.9227 11.6823 16.8806 12.628C16.8419 13.5069 16.6943 13.9815 16.5713 14.298C16.4096 14.7163 16.2128 15.0186 15.9 15.3315C15.5836 15.6479 15.2849 15.8413 14.8666 16.003C14.5503 16.1261 14.0723 16.2737 13.1971 16.3124C12.2482 16.3546 11.9635 16.3651 9.5629 16.3651C7.15882 16.3651 6.87413 16.3546 5.92867 16.3124C5.04998 16.2737 4.57549 16.1261 4.25917 16.003C3.84092 15.8413 3.53865 15.6444 3.22584 15.3315C2.90951 15.0151 2.7162 14.7163 2.55452 14.298C2.43151 13.9815 2.28389 13.5034 2.24523 12.628C2.20305 11.6788 2.19251 11.3941 2.19251 8.99291C2.19251 6.58824 2.20305 6.30347 2.24523 5.35778C2.28389 4.47888 2.43151 4.00427 2.55452 3.68787C2.7162 3.26951 2.91303 2.96717 3.22584 2.65428C3.54216 2.33787 3.84092 2.14452 4.25917 1.9828C4.57549 1.85975 5.0535 1.7121 5.92867 1.67343C6.87413 1.63124 7.15882 1.62069 9.5629 1.62069ZM9.5629 0C7.12016 0 6.81438 0.0105468 5.85486 0.052734C4.89885 0.0949212 4.24159 0.249608 3.67221 0.471091C3.07822 0.70312 2.57561 1.00898 2.07652 1.51171C1.57391 2.01092 1.26813 2.51366 1.03616 3.10428C0.814731 3.67732 0.660083 4.33122 0.617907 5.28746C0.57573 6.25074 0.565186 6.5566 0.565186 8.99994C0.565186 11.4433 0.57573 11.7491 0.617907 12.7089C0.660083 13.6651 0.814731 14.3226 1.03616 14.8921C1.26813 15.4862 1.57391 15.989 2.07652 16.4882C2.57561 16.9874 3.07822 17.2968 3.66869 17.5253C4.24159 17.7468 4.89533 17.9014 5.85134 17.9436C6.81086 17.9858 7.11664 17.9964 9.55938 17.9964C12.0021 17.9964 12.3079 17.9858 13.2674 17.9436C14.2234 17.9014 14.8807 17.7468 15.4501 17.5253C16.0405 17.2968 16.5432 16.9874 17.0422 16.4882C17.5413 15.989 17.8506 15.4862 18.0791 14.8956C18.3005 14.3226 18.4552 13.6687 18.4973 12.7124C18.5395 11.7527 18.5501 11.4468 18.5501 9.00346C18.5501 6.56011 18.5395 6.25425 18.4973 5.2945C18.4552 4.33825 18.3005 3.68083 18.0791 3.11131C17.8577 2.51365 17.5519 2.01092 17.0493 1.51171C16.5502 1.01249 16.0476 0.70312 15.4571 0.474606C14.8842 0.253123 14.2305 0.0984368 13.2745 0.0562496C12.3114 0.0105468 12.0056 0 9.5629 0Z"
+                                                fill="#9E9EA9"></path>
+                                            <path
+                                                d="M9.56328 4.37695C7.01158 4.37695 4.94141 6.44764 4.94141 8.99997C4.94141 11.5523 7.01158 13.623 9.56328 13.623C12.115 13.623 14.1852 11.5523 14.1852 8.99997C14.1852 6.44764 12.115 4.37695 9.56328 4.37695ZM9.56328 11.9988C7.90784 11.9988 6.56521 10.6558 6.56521 8.99997C6.56521 7.34412 7.90784 6.00116 9.56328 6.00116C11.2187 6.00116 12.5613 7.34412 12.5613 8.99997C12.5613 10.6558 11.2187 11.9988 9.56328 11.9988Z"
+                                                fill="#9E9EA9"></path>
+                                            <path
+                                                d="M15.4471 4.19404C15.4471 4.79169 14.9621 5.27333 14.3681 5.27333C13.7706 5.27333 13.2891 4.78817 13.2891 4.19404C13.2891 3.59638 13.7741 3.11475 14.3681 3.11475C14.9621 3.11475 15.4471 3.5999 15.4471 4.19404Z"
+                                                fill="#9E9EA9"></path>
+                                        </g>
+                                        <defs>
+                                            <clippath id="clip0_1208_14435">
+                                                <rect width="17.9954" height="17.9999" fill="#9E9EA9"
+                                                    transform="translate(0.565186)"></rect>
+                                            </clippath>
+                                        </defs>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com" target="_blank" class="svg-link d-block">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewbox="0 0 20 18"
+                                        fill="none">
+                                        <g clip-path="url(#clip0_1208_14433)">
+                                            <path
+                                                d="M17.8878 0H1.856C1.08803 0 0.467041 0.580074 0.467041 1.29726V16.6991C0.467041 17.4163 1.08803 17.9999 1.856 17.9999H17.8878C18.6558 17.9999 19.2804 17.4163 19.2804 16.7026V1.29726C19.2804 0.580074 18.6558 0 17.8878 0ZM6.04859 15.3386H3.25598V6.74644H6.04859V15.3386ZM4.65229 5.57574C3.75571 5.57574 3.03184 4.88317 3.03184 4.02888C3.03184 3.17459 3.75571 2.48201 4.65229 2.48201C5.54519 2.48201 6.26906 3.17459 6.26906 4.02888C6.26906 4.87965 5.54519 5.57574 4.65229 5.57574ZM16.4988 15.3386H13.7099V11.162C13.7099 10.1671 13.6915 8.88392 12.2585 8.88392C10.8071 8.88392 10.5866 9.97025 10.5866 11.0917V15.3386H7.80133V6.74644H10.4764V7.92065H10.5131C10.8842 7.24565 11.7955 6.53199 13.1514 6.53199C15.9771 6.53199 16.4988 8.31088 16.4988 10.6241V15.3386Z"
+                                                fill="#9E9EA9"></path>
+                                        </g>
+                                        <defs>
+                                            <clippath id="clip0_1208_14433">
+                                                <rect width="18.8134" height="17.9999" fill="#9E9EA9"
+                                                    transform="translate(0.467041)"></rect>
+                                            </clippath>
+                                        </defs>
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <div class="scroll-progress-wrap">
+        <svg class="scroll-progress-circle" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+                style="transition: stroke-dashoffset 10ms linear; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;">
+            </path>
+        </svg>
+    </div>
+    <!-- Scroll Top -->
+
+
+    <script src="public/assets/global/jquery-form/jquery.form.min.js" style=""></script>
+
+    <script src="public/assets/global/tagify-master/dist/tagify.min.js" style=""></script>
+
+    <script src="public/assets/global/summernote/summernote-lite.min.js" style=""></script>
+
+    <script src="public/assets/global/bootstrap-5.3.3/js/bootstrap.bundle.min.js" style=""></script>
+    <script src="public/assets/global/nice-select/jquery.nice-select.min.js" style=""></script>
+    <script src="public/assets/global/select2/select2.min.js" style=""></script>
+
+    <script src="public/assets/frontend/theme/vendors/image-zoom/image-zoom.min.js" style=""></script>
+    <script src="public/assets/frontend/theme/vendors/mixitup/mixitup.min.js" style=""></script>
+    <script src="public/assets/frontend/theme/vendors/jquery-ui/jquery-ui.js" style=""></script>
+    <script src="public/assets/frontend/theme/vendors/swiper/swiper-bundle.min.js" style=""></script>
+    <script src="public/assets/frontend/theme/vendors/rprogressbar/jquery.waypoints.js" style=""></script>
+    <script src="public/assets/frontend/theme/vendors/rprogressbar/jQuery.rProgressbar.min.js" style=""></script>
+    <script src="public/assets/frontend/theme/vendors/magnific-popup/jquery.magnific-popup.min.js" style=""></script>
+    <script src="public/assets/frontend/theme/vendors/dript/drift.min.js" style=""></script>
+
+    <script type="module" src="public/assets/frontend/theme/vendors/zoom/zoom.js" style=""></script>
+    <script src="public/assets/frontend/theme/vendors/venobox/venobox.min.js" style=""></script>
+    <script src="public/assets/frontend/theme/vendors/wow-js/wow.min.js" style=""></script>
+    <script src="public/assets/frontend/theme/js/script.js" style=""></script>
+</body>
+
+</html>
